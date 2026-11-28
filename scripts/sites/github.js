@@ -32,6 +32,7 @@
     { label: "Link", command: LINK_COMMAND },
     { label: "Ask-Me", command: "/ask-me {fullReference}" },
     { label: "Plan-Create", command: "/plan-create {fullReference}" },
+    { label: "Plan-Implement", command: "/plan-implement {fullReference}" },
     { label: "Plan-Create and implement", command: "/plan-create-and-implement {fullReference}" },
     { label: "Concept", command: "/concept {reference}" },
     { label: "Concept with mockup", command: "/concept {reference} mockup" },

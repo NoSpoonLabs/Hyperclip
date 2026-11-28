@@ -37,6 +37,7 @@ Issue pages get a row of pills below the title:
 | **Link** | `/link acme/shop#728` |
 | **Ask-Me** | `/ask-me acme/shop#728` |
 | **Plan-Create** | `/plan-create acme/shop#728` |
+| **Plan-Implement** | `/plan-implement acme/shop#728` |
 | **Plan-Create and implement** | `/plan-create-and-implement acme/shop#728` |
 | **Concept** | `/concept shop#728` |
 | **Concept with mockup** | `/concept shop#728 mockup` |
