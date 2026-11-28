@@ -1,14 +1,16 @@
-# Runs `npm run check` on every pull request: syntax of all scripts, version fields, build from the manifest.
-name: Check
+# Runs `npm run check` on every pull request and on a manual start (Actions → Validate extension → Run workflow):
+# syntax of all scripts, version fields, build from the manifest.
+name: Validate extension
 
 on:
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
-  check:
+  validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5

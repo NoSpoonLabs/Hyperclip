@@ -85,7 +85,8 @@ With browser automation: GitHub's CSP blocks injected inline scripts, so load th
 - Keep commits small and focused; write the message in the imperative mood ("Add Skirnir button").
 - Update `README.md` when behavior changes, and `AGENTS.md` when conventions change.
 - Do not commit `publish/`, IDE settings or local tooling files (see `.gitignore`).
-- Pull requests run the `Check` and `Secret scan` workflows. Changes below `.github/` need the maintainer's review
+- Pull requests run the `Validate extension` (`npm run check`) and `Secret scan` workflows; `Validate extension`
+  can also be started by hand under **Actions**. Changes below `.github/` need the maintainer's review
   (`.github/CODEOWNERS`).
 
 ## Release
