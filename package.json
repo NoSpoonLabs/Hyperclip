@@ -1,0 +1,13 @@
+{
+  "name": "hyperclip",
+  "version": "2026.11.7",
+  "description": "Chrome extension that adds copy-link buttons to supported websites.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "bump": "node dev-scripts/bump-version.js",
+    "check": "node dev-scripts/check.js",
+    "icons": "node dev-scripts/generate-icons.js",
+    "publish": "node dev-scripts/publish.js"
+  }
+}

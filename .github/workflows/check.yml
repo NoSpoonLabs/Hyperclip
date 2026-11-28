@@ -1,0 +1,16 @@
+# Runs `npm run check` on every pull request: syntax of all scripts, version fields, build from the manifest.
+name: Check
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      # The runner's own Node.js is enough: the project has no dependencies, so there is nothing to install.
+      - run: npm run check
