@@ -1,6 +1,6 @@
 {
   "name": "hyperclip",
-  "version": "2026.11.7",
+  "version": "2026.11.8",
   "description": "Chrome extension that adds copy-link buttons to supported websites.",
   "license": "MIT",
   "private": true,

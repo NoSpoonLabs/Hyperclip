@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Hyperclip",
-  "version": "2026.11.7",
+  "version": "2026.11.8",
   "description": "Adds copy-link buttons to supported websites (currently thecodinglove.com and GitHub).",
   "icons": {
     "16": "icons/icon16.png",
